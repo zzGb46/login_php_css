@@ -53,6 +53,74 @@ echo 'hi ' . $_SESSION['usuario'];
 
 <!DOCTYPE html>
 <html lang="en">
+    <style>
+        *{
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+            font-family: arial, sans-serif;
+        }
+        body{
+            background-image: linear-gradient(to top, yellow, white, blue );
+            background-attachment: fixed;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: flex-start;
+            min-height: 100vh;
+        }
+        header{
+            width: 100%;
+            padding: 20px;
+            background: black;
+            color: white;
+            text-align: center;
+            font-size: 22px;
+            font-weight: bold;
+        }
+        main{
+            margin-top: 40px;
+            background-image: linear-gradient(to top, white, grey, black);
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 0 15px rgba(0,0,0,0.5);
+            width: 80%;
+            max-width: 900px;
+        }
+        h2{
+            color: white;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+        table{
+            width: 100%;
+            border-collapse: collapse;
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+        th, td{
+            padding: 12px;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+        }
+        th{
+            background: black;
+            color: white;
+        }
+        tr:hover{
+            background: #f2f2f2;
+        }
+        .mensagem{
+            margin-top: 20px;
+            padding: 15px;
+            background-color: black;
+            color: white;
+            text-align: center;
+            font-size: 18px;
+            border-radius: 10px;
+        }
+    </style>
 
 <head>
   <meta charset="UTF-8">
